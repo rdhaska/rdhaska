@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GitHub Profile Cards Preview</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #1f2328;
+      --muted: #656d76;
+      --border: #d0d7de;
+      --surface: #f6f8fa;
+    }
+    body.dark {
+      --bg: #0d1117;
+      --fg: #e6edf3;
+      --muted: #848d97;
+      --border: #30363d;
+      --surface: #161b22;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 64px;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .bar {
+      max-width: 896px;
+      margin: 0 auto 20px;
+      padding: 12px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .bar strong { font-size: 14px; }
+    .bar span { font-size: 12px; color: var(--muted); }
+    .controls { display: flex; gap: 8px; }
+    button {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    button.active {
+      background: #E1141A;
+      border-color: #E1141A;
+      color: #FBF3EC;
+    }
+    .readme {
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 28px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .readme img { display: block; height: auto; }
+    .full { width: 100%; }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      align-items: stretch;
+      gap: 2%;
+    }
+    .half { width: 49%; }
+    .quarter { width: 23%; }
+    .side-by-side {
+      max-width: 1840px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+    .pane {
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .pane.light { background: #ffffff; color: #1f2328; border-color: #d0d7de; }
+    .pane.dark { background: #0d1117; color: #e6edf3; border-color: #30363d; }
+    .pane h2 {
+      margin: 0 0 12px;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.7;
+    }
+    .stack { display: flex; flex-direction: column; gap: 10px; }
+    .stack img { display: block; height: auto; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <div>
+      <strong>GitHub Profile Cards Preview</strong>
+      <span> · GitHub README width (896px)</span>
+    </div>
+    <div class="controls">
+      <button id="btn-light" class="active">Light</button>
+      <button id="btn-dark">Dark</button>
+      <button id="btn-both">Side by Side</button>
+    </div>
+  </div>
+  <main id="root"></main>
+  <script>
+    const root = document.getElementById("root");
+    const btnLight = document.getElementById("btn-light");
+    const btnDark = document.getElementById("btn-dark");
+    const btnBoth = document.getElementById("btn-both");
+
+    function renderStack(mode) {
+      const s = (name) => `/profile/cards/${name}-${mode}.svg`;
+      return `
+        <div class="stack">
+          <img class="full" src="${s("header")}" alt="Header" />
+          <img class="full" src="${s("about")}" alt="About" />
+          <img class="full" src="${s("stack")}" alt="Stack" />
+          <div class="row">
+            <img class="half" src="${s("stats")}" alt="Stats" />
+            <img class="half" src="${s("languages")}" alt="Languages" />
+          </div>
+          <img class="full" src="${s("streak")}" alt="Streak" />
+          <img class="full" src="${s("projects-heading")}" alt="Projects heading" />
+          <div class="row">
+            <img class="half" src="${s("project-1")}" alt="Project 1" />
+            <img class="half" src="${s("project-2")}" alt="Project 2" />
+          </div>
+          <div class="row">
+            <img class="half" src="${s("project-3")}" alt="Project 3" />
+            <img class="half" src="${s("project-4")}" alt="Project 4" />
+          </div>
+          <div class="row">
+            <img class="quarter" src="${s("link-1")}" alt="Link 1" />
+            <img class="quarter" src="${s("link-2")}" alt="Link 2" />
+            <img class="quarter" src="${s("link-3")}" alt="Link 3" />
+            <img class="quarter" src="${s("link-4")}" alt="Link 4" />
+          </div>
+          <img class="full" src="${s("footer")}" alt="Footer" />
+        </div>`;
+    }
+
+    function setActive(btn) {
+      [btnLight, btnDark, btnBoth].forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    function showSingle(mode) {
+      document.body.classList.toggle("dark", mode === "dark");
+      setActive(mode === "dark" ? btnDark : btnLight);
+      root.innerHTML = `<div class="readme">${renderStack(mode)}</div>`;
+    }
+
+    function showBoth() {
+      document.body.classList.remove("dark");
+      setActive(btnBoth);
+      root.innerHTML = `
+        <div class="side-by-side">
+          <section class="pane light"><h2>Light mode</h2>${renderStack("light")}</section>
+          <section class="pane dark"><h2>Dark mode</h2>${renderStack("dark")}</section>
+        </div>`;
+    }
+
+    btnLight.addEventListener("click", () => showSingle("light"));
+    btnDark.addEventListener("click", () => showSingle("dark"));
+    btnBoth.addEventListener("click", showBoth);
+    showSingle("light");
+  </script>
+</body>
+</html>

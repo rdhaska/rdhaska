@@ -1,0 +1,118 @@
+{
+  "username": "rdhaska",
+  "headerName": "RDHASKA",
+  "role": "Full stack developer who builds cinematic portfolio sites",
+  "location": "Indonesia",
+  "avatar": "Avatar.jpg",
+  "avatarCrop": {
+    "x": 0.36,
+    "y": 0.25,
+    "size": 0.40
+  },
+  "about": [
+    {
+      "message": "feat: building animated SVG cards for my GitHub profile",
+      "date": "today"
+    },
+    {
+      "message": "chore: learning shader math and generative SVG layouts",
+      "date": "this week"
+    },
+    {
+      "message": "ship: launched a full stack portfolio with custom motion",
+      "date": "last month"
+    },
+    {
+      "message": "init: wrote my first line of production code",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "PHP", "icon": "php" },
+    { "name": "Laravel", "icon": "laravel" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Figma", "icon": "figma" }
+  ],
+  "projects": [
+    {
+      "name": "rdhaska",
+      "url": "https://github.com/rdhaska/rdhaska",
+      "description": "Animated SVG GitHub profile cards generated with Node.js and GitHub Actions.",
+      "language": "JavaScript",
+      "tags": ["svg", "profile", "nodejs"]
+    },
+    {
+      "name": "Recordly",
+      "url": "https://github.com/rdhaska/Recordly",
+      "description": "Create polished demo videos without editing skills. Mac/Windows/Linux.",
+      "language": "TypeScript",
+      "tags": ["video", "fork", "desktop"]
+    },
+    {
+      "name": "pkkwu_absensi",
+      "url": "https://github.com/rdhaska/pkkwu_absensi",
+      "description": "Attendance web app project built for PKKWU.",
+      "language": "PHP",
+      "tags": ["web", "attendance"]
+    },
+    {
+      "name": "NeuMech",
+      "url": "https://github.com/rdhaska/NeuMech",
+      "description": "Config files for my GitHub profile.",
+      "language": "Markdown",
+      "tags": ["config", "profile"]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://instagram.com/rdhaska",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/rdhaska",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/rdhaska",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:rdhaska@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "face": ["#F1E2DD", "#F9D6D0", "#F5B0A8", "#EE847A", "#E64E4D", "#E1141A", "#B10C12", "#6F070B"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "face": ["#24100F", "#430B0F", "#660E14", "#8F1219", "#BC141B", "#E1141A", "#F24448", "#FF8A8D"]
+    }
+  }
+}

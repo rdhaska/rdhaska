@@ -856,11 +856,12 @@ function renderLanguages(data, palette, mode) {
     pcts[order[k % order.length].i] += 1;
   }
 
-  // Cohesive red-accent palette ordered strongest to softest
+  // Accent palette ordered strongest to softest (reads from config.json colors)
   const langColors =
-    mode === "dark"
-      ? ["#FF5A5E", "#E1141A", "#B5151C", "#8A1016", "#640E13", "#3D181A"]
-      : ["#9A0B10", "#E1141A", "#F06058", "#F49A92", "#F7C6BF", "#EAD3CC"];
+    palette.languages ||
+    (mode === "dark"
+      ? [palette.squares[4], palette.squares[3], palette.squares[2], palette.squares[1], palette.squares[0], palette.border]
+      : [palette.squares[4], palette.squares[3], palette.squares[2], palette.squares[1], palette.squares[0], palette.border]);
 
   const flatSquares = [];
   items.forEach((l, idx) => {
@@ -995,7 +996,7 @@ function renderStreak(data, palette, mode) {
 
     if (isLongest) {
       const sDelay = (1.35 + (longestOrder.get(day.date) || 0) * 0.055).toFixed(2);
-      const glowFill = mode === "dark" ? "#FF5A5E" : "#E1141A";
+      const glowFill = mode === "dark" ? palette.squares[4] : palette.squares[3];
       rects.push(
         `<rect class="anim pop" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2.5" fill="${baseFill}" style="animation-delay:${popDelay}s"/>`,
         `<rect class="anim streak-lit" x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2.5" fill="${glowFill}" stroke="${palette.text}" stroke-width="1" style="animation-delay:${sDelay}s"/>`

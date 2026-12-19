@@ -3,11 +3,11 @@
   "headerName": "RDHASKA",
   "role": "Full stack developer who builds cinematic portfolio sites",
   "location": "Indonesia",
-  "avatar": "Avatar.jpg",
+  "avatar": "Avatar1.jpeg",
   "avatarCrop": {
-    "x": 0.36,
-    "y": 0.25,
-    "size": 0.40
+    "x": 0.44,
+    "y": 0.50,
+    "size": 0.17
   },
   "about": [
     {
@@ -88,7 +88,7 @@
     },
     {
       "label": "LinkedIn",
-      "url": "https://linkedin.com/in/rdhaska",
+      "url": "https://linkedin.com/in/ridho-aska-82b310353",
       "icon": "linkedin"
     },
     {
@@ -99,20 +99,22 @@
   ],
   "colors": {
     "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "secondary": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
-      "face": ["#F1E2DD", "#F9D6D0", "#F5B0A8", "#EE847A", "#E64E4D", "#E1141A", "#B10C12", "#6F070B"]
+      "card": "#F1F6FC",
+      "border": "#CFE0F2",
+      "text": "#0B1A2E",
+      "secondary": "#4E6784",
+      "squares": ["#E2ECF7", "#BDD8F6", "#74B0F0", "#2563EB", "#103580"],
+      "face": ["#E2ECF7", "#D6E6FA", "#B0D0F7", "#80B2F2", "#4B8CEB", "#2563EB", "#1A4BB8", "#0E2A6B"],
+      "languages": ["#103580", "#2563EB", "#4F8EF2", "#7EB3F7", "#B8D6FA", "#D9E7F7"]
     },
     "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "secondary": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
-      "face": ["#24100F", "#430B0F", "#660E14", "#8F1219", "#BC141B", "#E1141A", "#F24448", "#FF8A8D"]
+      "card": "#09111C",
+      "border": "#1B2C42",
+      "text": "#F1F6FC",
+      "secondary": "#8CA4C2",
+      "squares": ["#111F33", "#123466", "#1C56A8", "#2563EB", "#60A5FA"],
+      "face": ["#111F33", "#12294A", "#163B6E", "#1A519A", "#2268CC", "#3B82F6", "#60A5FA", "#93C5FD"],
+      "languages": ["#60A5FA", "#3B82F6", "#2563EB", "#1D4ED8", "#163B6E", "#243449"]
     }
   }
 }

@@ -48,36 +48,36 @@
   
   </style>
 
-  <rect x="0.5" y="0.5" width="1279" height="285" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
-  <rect x="34" y="22" width="12" height="12" rx="2.5" fill="#E1141A"/>
-  <text x="56" y="33" font-size="13" font-weight="700" fill="#A98F8B">$ git log --graph --oneline --decorate</text>
-  <line x1="34" y1="48" x2="1246" y2="48" stroke="#2E1A1C" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="1279" height="285" rx="12" fill="#09111C" stroke="#1B2C42" stroke-width="1"/>
+  <rect x="34" y="22" width="12" height="12" rx="2.5" fill="#2563EB"/>
+  <text x="56" y="33" font-size="13" font-weight="700" fill="#8CA4C2">$ git log --graph --oneline --decorate</text>
+  <line x1="34" y1="48" x2="1246" y2="48" stroke="#1B2C42" stroke-width="1"/>
 
-  <line class="anim-line" x1="48" y1="78" x2="48" y2="210" stroke="#9A1218" stroke-width="2.5" stroke-linecap="round"/>
+  <line class="anim-line" x1="48" y1="78" x2="48" y2="210" stroke="#1C56A8" stroke-width="2.5" stroke-linecap="round"/>
   
   <g class="anim-fade" style="animation-delay:0.15s">
-    <rect x="42" y="72" width="12" height="12" rx="2.5" fill="#E1141A" stroke="#140A0B" stroke-width="2"/>
-    <text x="74" y="83" font-size="14" font-weight="700" fill="#FF5A5E">a918a7c</text><text x="150" y="83" font-size="13" font-weight="700" fill="#FF5A5E"> (HEAD -&gt; main)</text>
-    <text x="286" y="83" font-size="14" fill="#FBF3EC">feat: building animated SVG cards for my GitHub profile</text>
-    <text x="1242" y="83" font-size="13" fill="#A98F8B" text-anchor="end">today</text>
+    <rect x="42" y="72" width="12" height="12" rx="2.5" fill="#2563EB" stroke="#09111C" stroke-width="2"/>
+    <text x="74" y="83" font-size="14" font-weight="700" fill="#60A5FA">a918a7c</text><text x="150" y="83" font-size="13" font-weight="700" fill="#60A5FA"> (HEAD -&gt; main)</text>
+    <text x="286" y="83" font-size="14" fill="#F1F6FC">feat: building animated SVG cards for my GitHub profile</text>
+    <text x="1242" y="83" font-size="13" fill="#8CA4C2" text-anchor="end">today</text>
   </g>
   <g class="anim-fade" style="animation-delay:0.39s">
-    <rect x="42" y="116" width="12" height="12" rx="2.5" fill="#9A1218" stroke="#140A0B" stroke-width="2"/>
-    <text x="74" y="127" font-size="14" font-weight="700" fill="#FF5A5E">aa97582</text>
-    <text x="162" y="127" font-size="14" fill="#FBF3EC">chore: learning shader math and generative SVG layouts</text>
-    <text x="1242" y="127" font-size="13" fill="#A98F8B" text-anchor="end">this week</text>
+    <rect x="42" y="116" width="12" height="12" rx="2.5" fill="#1C56A8" stroke="#09111C" stroke-width="2"/>
+    <text x="74" y="127" font-size="14" font-weight="700" fill="#60A5FA">aa97582</text>
+    <text x="162" y="127" font-size="14" fill="#F1F6FC">chore: learning shader math and generative SVG layouts</text>
+    <text x="1242" y="127" font-size="13" fill="#8CA4C2" text-anchor="end">this week</text>
   </g>
   <g class="anim-fade" style="animation-delay:0.63s">
-    <rect x="42" y="160" width="12" height="12" rx="2.5" fill="#9A1218" stroke="#140A0B" stroke-width="2"/>
-    <text x="74" y="171" font-size="14" font-weight="700" fill="#FF5A5E">43c8cb7</text>
-    <text x="162" y="171" font-size="14" fill="#FBF3EC">ship: launched a full stack portfolio with custom motion</text>
-    <text x="1242" y="171" font-size="13" fill="#A98F8B" text-anchor="end">last month</text>
+    <rect x="42" y="160" width="12" height="12" rx="2.5" fill="#1C56A8" stroke="#09111C" stroke-width="2"/>
+    <text x="74" y="171" font-size="14" font-weight="700" fill="#60A5FA">43c8cb7</text>
+    <text x="162" y="171" font-size="14" fill="#F1F6FC">ship: launched a full stack portfolio with custom motion</text>
+    <text x="1242" y="171" font-size="13" fill="#8CA4C2" text-anchor="end">last month</text>
   </g>
   <g class="anim-fade" style="animation-delay:0.87s">
-    <rect x="42" y="204" width="12" height="12" rx="2.5" fill="#9A1218" stroke="#140A0B" stroke-width="2"/>
-    <text x="74" y="215" font-size="14" font-weight="700" fill="#FF5A5E">b67046e</text>
-    <text x="162" y="215" font-size="14" fill="#FBF3EC">init: wrote my first line of production code</text>
-    <text x="1242" y="215" font-size="13" fill="#A98F8B" text-anchor="end">2024</text>
+    <rect x="42" y="204" width="12" height="12" rx="2.5" fill="#1C56A8" stroke="#09111C" stroke-width="2"/>
+    <text x="74" y="215" font-size="14" font-weight="700" fill="#60A5FA">b67046e</text>
+    <text x="162" y="215" font-size="14" fill="#F1F6FC">init: wrote my first line of production code</text>
+    <text x="1242" y="215" font-size="13" fill="#8CA4C2" text-anchor="end">2024</text>
   </g>
 
 </svg>

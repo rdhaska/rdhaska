@@ -93,7 +93,7 @@
   <img alt="GitHub" src="profile/cards/link-2-light.svg" width="23%" />
 </picture></a>
 &nbsp;
-<a href="https://linkedin.com/in/rdhaska"><picture>
+<a href="https://linkedin.com/in/ridho-aska-82b310353"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
   <img alt="LinkedIn" src="profile/cards/link-3-light.svg" width="23%" />

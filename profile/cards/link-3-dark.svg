@@ -48,11 +48,11 @@
   
   </style>
 
-  <rect x="0.5" y="0.5" width="295" height="83" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
-  <rect class="anim pop" x="270" y="14" width="9" height="9" rx="2" fill="#5A0D12" style="animation-delay:0.34s"/><rect class="anim pop" x="256" y="14" width="9" height="9" rx="2" fill="#9A1218" style="animation-delay:0.42s"/><rect class="anim pop" x="270" y="28" width="9" height="9" rx="2" fill="#E1141A" style="animation-delay:0.50s"/>
+  <rect x="0.5" y="0.5" width="295" height="83" rx="12" fill="#09111C" stroke="#1B2C42" stroke-width="1"/>
+  <rect class="anim pop" x="270" y="14" width="9" height="9" rx="2" fill="#123466" style="animation-delay:0.34s"/><rect class="anim pop" x="256" y="14" width="9" height="9" rx="2" fill="#1C56A8" style="animation-delay:0.42s"/><rect class="anim pop" x="270" y="28" width="9" height="9" rx="2" fill="#2563EB" style="animation-delay:0.50s"/>
   <g class="anim-fade" style="animation-delay:0.36s">
-    <g transform="translate(26, 27) scale(1.2500)" color="#FF5A5E"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><line x1="8" y1="10.5" x2="8" y2="16.5"/><circle cx="8" cy="7.5" r="0.9" fill="currentColor" stroke="none"/><path d="M12 16.5v-6m0 2.5a2.5 2.5 0 0 1 4.5-1.5v5"/></g></g>
-    <text x="72" y="48" font-size="18" font-weight="700" fill="#FBF3EC">LinkedIn</text>
+    <g transform="translate(26, 27) scale(1.2500)" color="#60A5FA"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><line x1="8" y1="10.5" x2="8" y2="16.5"/><circle cx="8" cy="7.5" r="0.9" fill="currentColor" stroke="none"/><path d="M12 16.5v-6m0 2.5a2.5 2.5 0 0 1 4.5-1.5v5"/></g></g>
+    <text x="72" y="48" font-size="18" font-weight="700" fill="#F1F6FC">LinkedIn</text>
   </g>
 
 </svg>

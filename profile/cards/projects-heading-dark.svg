@@ -40,10 +40,10 @@
   
   </style>
 
-  <rect x="0.5" y="0.5" width="1279" height="67" rx="12" fill="#140A0B" stroke="#2E1A1C" stroke-width="1"/>
-  <rect x="34" y="28" width="12" height="12" rx="2.5" fill="#E1141A"/>
-  <text x="56" y="39" font-size="14" font-weight="700" fill="#FBF3EC">PROJECTS</text>
-  <text x="148" y="39" font-size="12.5" fill="#A98F8B">4 selected repositories</text>
-  <rect class="anim pop" x="1118" y="28" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:0.05s"/><rect class="anim pop" x="1134" y="28" width="12" height="12" rx="2.5" fill="#24100F" style="animation-delay:0.13s"/><rect class="anim pop" x="1150" y="28" width="12" height="12" rx="2.5" fill="#5A0D12" style="animation-delay:0.21s"/><rect class="anim pop" x="1166" y="28" width="12" height="12" rx="2.5" fill="#5A0D12" style="animation-delay:0.29s"/><rect class="anim pop" x="1182" y="28" width="12" height="12" rx="2.5" fill="#9A1218" style="animation-delay:0.37s"/><rect class="anim pop" x="1198" y="28" width="12" height="12" rx="2.5" fill="#E1141A" style="animation-delay:0.45s"/><rect class="anim pop" x="1214" y="28" width="12" height="12" rx="2.5" fill="#E1141A" style="animation-delay:0.53s"/><rect class="anim pop" x="1230" y="28" width="12" height="12" rx="2.5" fill="#FF5A5E" style="animation-delay:0.61s"/>
+  <rect x="0.5" y="0.5" width="1279" height="67" rx="12" fill="#09111C" stroke="#1B2C42" stroke-width="1"/>
+  <rect x="34" y="28" width="12" height="12" rx="2.5" fill="#2563EB"/>
+  <text x="56" y="39" font-size="14" font-weight="700" fill="#F1F6FC">PROJECTS</text>
+  <text x="148" y="39" font-size="12.5" fill="#8CA4C2">4 selected repositories</text>
+  <rect class="anim pop" x="1118" y="28" width="12" height="12" rx="2.5" fill="#111F33" style="animation-delay:0.05s"/><rect class="anim pop" x="1134" y="28" width="12" height="12" rx="2.5" fill="#111F33" style="animation-delay:0.13s"/><rect class="anim pop" x="1150" y="28" width="12" height="12" rx="2.5" fill="#123466" style="animation-delay:0.21s"/><rect class="anim pop" x="1166" y="28" width="12" height="12" rx="2.5" fill="#123466" style="animation-delay:0.29s"/><rect class="anim pop" x="1182" y="28" width="12" height="12" rx="2.5" fill="#1C56A8" style="animation-delay:0.37s"/><rect class="anim pop" x="1198" y="28" width="12" height="12" rx="2.5" fill="#2563EB" style="animation-delay:0.45s"/><rect class="anim pop" x="1214" y="28" width="12" height="12" rx="2.5" fill="#2563EB" style="animation-delay:0.53s"/><rect class="anim pop" x="1230" y="28" width="12" height="12" rx="2.5" fill="#60A5FA" style="animation-delay:0.61s"/>
 
 </svg>

@@ -48,23 +48,23 @@
   
   </style>
 
-  <rect x="0.5" y="0.5" width="629" height="195" rx="12" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1"/>
-  <rect class="anim pop" x="28" y="22" width="10" height="10" rx="2" fill="#9A0B10" style="animation-delay:0.42s"/><rect class="anim pop" x="44" y="22" width="10" height="10" rx="2" fill="#9A0B10" style="animation-delay:0.46s"/><rect class="anim pop" x="60" y="22" width="10" height="10" rx="2" fill="#9A0B10" style="animation-delay:0.51s"/><rect class="anim pop" x="76" y="22" width="10" height="10" rx="2" fill="#9A0B10" style="animation-delay:0.55s"/><rect class="anim pop" x="92" y="22" width="10" height="10" rx="2" fill="#E1141A" style="animation-delay:0.60s"/><rect class="anim pop" x="108" y="22" width="10" height="10" rx="2" fill="#E1141A" style="animation-delay:0.65s"/><rect class="anim pop" x="124" y="22" width="10" height="10" rx="2" fill="#E1141A" style="animation-delay:0.69s"/><rect class="anim pop" x="140" y="22" width="10" height="10" rx="2" fill="#E1141A" style="animation-delay:0.73s"/><rect class="anim pop" x="156" y="22" width="10" height="10" rx="2" fill="#F08A80" style="animation-delay:0.78s"/><rect class="anim pop" x="172" y="22" width="10" height="10" rx="2" fill="#F08A80" style="animation-delay:0.82s"/><rect class="anim pop" x="188" y="22" width="10" height="10" rx="2" fill="#F08A80" style="animation-delay:0.87s"/><rect class="anim pop" x="204" y="22" width="10" height="10" rx="2" fill="#F08A80" style="animation-delay:0.92s"/>
-  <text x="602" y="31" font-size="14" font-weight="700" fill="#7A5E5A" text-anchor="end">↗</text>
+  <rect x="0.5" y="0.5" width="629" height="195" rx="12" fill="#F1F6FC" stroke="#CFE0F2" stroke-width="1"/>
+  <rect class="anim pop" x="28" y="22" width="10" height="10" rx="2" fill="#103580" style="animation-delay:0.42s"/><rect class="anim pop" x="44" y="22" width="10" height="10" rx="2" fill="#103580" style="animation-delay:0.46s"/><rect class="anim pop" x="60" y="22" width="10" height="10" rx="2" fill="#103580" style="animation-delay:0.51s"/><rect class="anim pop" x="76" y="22" width="10" height="10" rx="2" fill="#103580" style="animation-delay:0.55s"/><rect class="anim pop" x="92" y="22" width="10" height="10" rx="2" fill="#2563EB" style="animation-delay:0.60s"/><rect class="anim pop" x="108" y="22" width="10" height="10" rx="2" fill="#2563EB" style="animation-delay:0.65s"/><rect class="anim pop" x="124" y="22" width="10" height="10" rx="2" fill="#2563EB" style="animation-delay:0.69s"/><rect class="anim pop" x="140" y="22" width="10" height="10" rx="2" fill="#2563EB" style="animation-delay:0.73s"/><rect class="anim pop" x="156" y="22" width="10" height="10" rx="2" fill="#74B0F0" style="animation-delay:0.78s"/><rect class="anim pop" x="172" y="22" width="10" height="10" rx="2" fill="#74B0F0" style="animation-delay:0.82s"/><rect class="anim pop" x="188" y="22" width="10" height="10" rx="2" fill="#74B0F0" style="animation-delay:0.87s"/><rect class="anim pop" x="204" y="22" width="10" height="10" rx="2" fill="#74B0F0" style="animation-delay:0.92s"/>
+  <text x="602" y="31" font-size="14" font-weight="700" fill="#4E6784" text-anchor="end">↗</text>
 
   <g class="anim-fade" style="animation-delay:0.64s">
-    <text x="28" y="68" font-size="20" font-weight="700" fill="#1E0B0C">NeuMech</text>
-    <text x="28" y="98" font-size="13.5" fill="#7A5E5A">Config files for my GitHub profile.</text>
+    <text x="28" y="68" font-size="20" font-weight="700" fill="#0B1A2E">NeuMech</text>
+    <text x="28" y="98" font-size="13.5" fill="#4E6784">Config files for my GitHub profile.</text>
 
-    <line x1="28" y1="138" x2="602" y2="138" stroke="#EAD3CC" stroke-width="1"/>
+    <line x1="28" y1="138" x2="602" y2="138" stroke="#CFE0F2" stroke-width="1"/>
 
-    <rect x="28" y="158" width="12" height="12" rx="3" fill="#E1141A"/>
-    <text x="48" y="169" font-size="13" font-weight="700" fill="#1E0B0C">Markdown</text>
+    <rect x="28" y="158" width="12" height="12" rx="3" fill="#2563EB"/>
+    <text x="48" y="169" font-size="13" font-weight="700" fill="#0B1A2E">Markdown</text>
 
-    <rect x="529" y="152" width="73" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-    <text x="565.5" y="168" font-size="11.5" fill="#7A5E5A" text-anchor="middle">profile</text>
-    <rect x="455" y="152" width="66" height="24" rx="5" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
-    <text x="488" y="168" font-size="11.5" fill="#7A5E5A" text-anchor="middle">config</text>
+    <rect x="529" y="152" width="73" height="24" rx="5" fill="#E2ECF7" stroke="#CFE0F2" stroke-width="1"/>
+    <text x="565.5" y="168" font-size="11.5" fill="#4E6784" text-anchor="middle">profile</text>
+    <rect x="455" y="152" width="66" height="24" rx="5" fill="#E2ECF7" stroke="#CFE0F2" stroke-width="1"/>
+    <text x="488" y="168" font-size="11.5" fill="#4E6784" text-anchor="middle">config</text>
   </g>
 
 </svg>

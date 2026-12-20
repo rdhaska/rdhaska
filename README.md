@@ -84,25 +84,25 @@
 <a href="https://instagram.com/rdhaska"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
-  <img alt="Instagram" src="profile/cards/link-1-light.svg" width="23%" />
+  <img alt="Instagram" src="profile/cards/link-1-light.svg" width="24%" />
 </picture></a>
 &nbsp;
 <a href="https://github.com/rdhaska"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-2-light.svg" />
-  <img alt="GitHub" src="profile/cards/link-2-light.svg" width="23%" />
+  <img alt="GitHub" src="profile/cards/link-2-light.svg" width="24%" />
 </picture></a>
 &nbsp;
 <a href="https://linkedin.com/in/ridho-aska-82b310353"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-3-light.svg" />
-  <img alt="LinkedIn" src="profile/cards/link-3-light.svg" width="23%" />
+  <img alt="LinkedIn" src="profile/cards/link-3-light.svg" width="24%" />
 </picture></a>
 &nbsp;
 <a href="mailto:rdhaska@gmail.com"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-4-light.svg" />
-  <img alt="Email" src="profile/cards/link-4-light.svg" width="23%" />
+  <img alt="Email" src="profile/cards/link-4-light.svg" width="24%" />
 </picture></a>
 </p>
 

@@ -1393,7 +1393,7 @@ function buildReadme(config) {
   }
 
   const linkRow = links
-    .map((l, idx) => `<a href="${escapeXml(l.url)}">${buildPicture(`link-${idx + 1}`, l.label, "23%")}</a>`)
+    .map((l, idx) => `<a href="${escapeXml(l.url)}">${buildPicture(`link-${idx + 1}`, l.label, "24%")}</a>`)
     .join("\n&nbsp;\n");
 
   return `<div align="center">

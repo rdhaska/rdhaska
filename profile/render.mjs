@@ -1372,11 +1372,7 @@ function renderFooter(palette, mode) {
 }
 
 function buildPicture(baseName, alt, width) {
-  return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${baseName}-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/${baseName}-light.svg" />
-  <img alt="${escapeXml(alt)}" src="profile/cards/${baseName}-light.svg" width="${width}" />
-</picture>`;
+  return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${baseName}-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="profile/cards/${baseName}-light.svg" /><img alt="${escapeXml(alt)}" src="profile/cards/${baseName}-light.svg" width="${width}" /></picture>`;
 }
 
 function buildReadme(config) {
@@ -1387,14 +1383,14 @@ function buildReadme(config) {
   for (let i = 0; i < projects.length; i += 2) {
     const pair = projects.slice(i, i + 2).map((p, j) => {
       const idx = i + j + 1;
-      return `<a href="${escapeXml(p.url)}">${buildPicture(`project-${idx}`, `${p.name} — ${p.description}`, "49%")}</a>`;
+      return `<a href="${escapeXml(p.url)}">${buildPicture(`project-${idx}`, `${p.name} — ${p.description}`, "48%")}</a>`;
     });
-    projectRows.push(`<p align="center">\n${pair.join("\n&nbsp;\n")}\n</p>`);
+    projectRows.push(`<p align="center">\n${pair.join(" ")}\n</p>`);
   }
 
   const linkRow = links
-    .map((l, idx) => `<a href="${escapeXml(l.url)}">${buildPicture(`link-${idx + 1}`, l.label, "24%")}</a>`)
-    .join("\n&nbsp;\n");
+    .map((l, idx) => `<a href="${escapeXml(l.url)}">${buildPicture(`link-${idx + 1}`, l.label, "23.5%")}</a>`)
+    .join(" ");
 
   return `<div align="center">
 
@@ -1411,9 +1407,7 @@ ${buildPicture("stack", "Tech stack", "100%")}
 <br />
 
 <p align="center">
-${buildPicture("stats", "GitHub stats", "49%")}
-&nbsp;
-${buildPicture("languages", "Programming languages breakdown", "49%")}
+${buildPicture("stats", "GitHub stats", "48%")} ${buildPicture("languages", "Programming languages breakdown", "48%")}
 </p>
 
 ${buildPicture("streak", "Contribution streak calendar", "100%")}

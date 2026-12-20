@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/header-light.svg" />
-  <img alt="RDHASKA — Full stack developer who builds cinematic portfolio sites" src="profile/cards/header-light.svg" width="100%" />
+  <img alt="RDHASKA — Full-Stack Software Engineer &amp; IT Consultant" src="profile/cards/header-light.svg" width="100%" />
 </picture>
 
 <br />
@@ -81,7 +81,7 @@
 </p>
 
 <p align="center">
-<a href="https://instagram.com/rdhaska"><picture>
+<a href="https://www.instagram.com/rdhaska/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="profile/cards/link-1-light.svg" />
   <img alt="Instagram" src="profile/cards/link-1-light.svg" width="24%" />

@@ -1,8 +1,8 @@
 {
   "username": "rdhaska",
   "headerName": "RDHASKA",
-  "role": "Full stack developer who builds cinematic portfolio sites",
-  "location": "Indonesia",
+  "role": "Full-Stack Software Engineer & IT Consultant",
+  "location": "Pekanbaru, Indonesia",
   "avatar": "Avatar1.jpeg",
   "avatarCrop": {
     "x": 0.44,
@@ -15,15 +15,15 @@
       "date": "today"
     },
     {
-      "message": "chore: learning shader math and generative SVG layouts",
+      "message": "chore: refining enterprise web systems & interactive UI",
       "date": "this week"
     },
     {
-      "message": "ship: launched a full stack portfolio with custom motion",
+      "message": "ship: launched rdhaska.my.id with Laravel, React & TypeScript",
       "date": "last month"
     },
     {
-      "message": "init: wrote my first line of production code",
+      "message": "init: started building full-stack web applications",
       "date": "2024"
     }
   ],
@@ -78,7 +78,7 @@
   "links": [
     {
       "label": "Instagram",
-      "url": "https://instagram.com/rdhaska",
+      "url": "https://www.instagram.com/rdhaska/",
       "icon": "instagram"
     },
     {

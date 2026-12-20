@@ -104,12 +104,15 @@
     }
     .row img { width: 100%; }
 
-    /* Mobile frame preview reflow */
+    /* Mobile frame keeps the same side-by-side grid as GitHub README, with tighter gap */
+    .readme.mobile-frame .stack { gap: 8px; }
     .readme.mobile-frame .row-half {
-      grid-template-columns: 1fr;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
     }
     .readme.mobile-frame .row-quarter {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 5px;
     }
 
     .side-by-side {
@@ -157,11 +160,14 @@
       .pane {
         padding: 12px;
       }
+      .stack { gap: 8px; }
       .row-half {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
       }
       .row-quarter {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 5px;
       }
     }
   </style>

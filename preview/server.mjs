@@ -1,6 +1,6 @@
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
-import { extname, join, dirname, normalize } from "node:path";
+import { extname, join, dirname, normalize, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -22,7 +22,7 @@ const server = createServer(async (req, res) => {
   const rel = urlPath === "/" ? "preview/index.html" : urlPath.replace(/^\/+/, "");
   const safePath = normalize(join(ROOT, rel));
 
-  if (!safePath.startsWith(ROOT)) {
+  if (safePath !== ROOT && !safePath.startsWith(ROOT + sep)) {
     res.writeHead(403);
     res.end("Forbidden");
     return;

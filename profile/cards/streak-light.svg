@@ -78,7 +78,7 @@
 
   <g class="anim-fade" style="animation-delay:0.4s">
     <text x="956" y="94" font-size="12" fill="#4E6784">Total contributions</text>
-    <text x="956" y="122" font-size="24" font-weight="700" fill="#0B1A2E">619</text>
+    <text x="956" y="122" font-size="24" font-weight="700" fill="#0B1A2E">621</text>
     <text x="956" y="139" font-size="11" fill="#4E6784">Dec 21 – Dec 20, 2026</text>
 
     <line x1="956" y1="154" x2="1246" y2="154" stroke="#CFE0F2" stroke-width="1"/>
